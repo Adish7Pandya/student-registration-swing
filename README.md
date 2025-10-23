@@ -2,6 +2,24 @@
 
 A simple Java Swing application to register students, validate inputs, and store them in a local SQLite database.
 
+## Visual description
+
+ ---------------------------------------------
+|          Student Registration                |
+|---------------------------------------------|
+| Full Name:   [__________________________]   |
+| Age:         [___]                          |
+| Email:       [__________________________]   |
+| Gender:      [Male ▼]                      |
+| Course:      [__________________________]   |
+| Phone:       [__________]                   |
+| Address:     [__________________________]   |
+|              [__________________________]   |
+|                                               |
+|   [ Save ]                [ Clear ]           |
+ ----------------------------------------------
+
+
 ## Features
 - Java Swing GUI with input validation
 - Stores data in `data/students.db` (SQLite)
@@ -28,17 +46,8 @@ mvn clean package
 mvn exec:java -Dexec.mainClass="com.example.studentreg.StudentRegistrationApp"
 ```
 
-Alternatively run the JAR:
-```bash
-java -cp target/student-registration-swing-1.0.0.jar:~/.m2/repository/org/xerial/sqlite-jdbc/3.41.2.1/sqlite-jdbc-3.41.2.1.jar com.example.studentreg.StudentRegistrationApp
-```
-
 ## Project structure
 - `src/main/java/com/example/studentreg/` - Java source files
 - `data/` - directory where `students.db` will be created
 - `pom.xml` - Maven configuration
-
-## Notes
-- The app uses SQLite to avoid external DB setup.
-- The database file `students.db` will be created automatically inside the project root on first run.
 
